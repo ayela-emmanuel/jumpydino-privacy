@@ -1,7 +1,7 @@
 {
-  "rev": 1,
-  "updated": "2026-11-27 11:20 UTC",
-  "note": "first version: the same behaviour as the 0.2.0 build",
+  "rev": 2,
+  "updated": "2026-11-27 12:39 UTC",
+  "note": "Frontline AdMob unit ids",
   "shooter": {
     "enabled": true,
     "rewarded": {
@@ -39,6 +39,15 @@
       "placements": {
         "results": true
       }
+    },
+    "units": {
+      "rewarded": {
+        "revive": "ca-app-pub-4743984323264721/4224308622",
+        "double_reward": "ca-app-pub-4743984323264721/9316853201",
+        "charge": "ca-app-pub-4743984323264721/1160382774"
+      },
+      "interstitial": "ca-app-pub-4743984323264721/1733876657",
+      "banner": "ca-app-pub-4743984323264721/6658900272"
     }
   },
   "match3": {
@@ -78,6 +87,11 @@
       "placements": {
         "results": true
       }
+    },
+    "units": {
+      "rewarded": {},
+      "interstitial": "",
+      "banner": ""
     }
   }
 }
