@@ -1,0 +1,83 @@
+{
+  "rev": 1,
+  "updated": "2026-11-27 11:20 UTC",
+  "note": "first version: the same behaviour as the 0.2.0 build",
+  "shooter": {
+    "enabled": true,
+    "rewarded": {
+      "revive": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
+      },
+      "double_reward": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
+      },
+      "charge": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
+      }
+    },
+    "interstitial": {
+      "enabled": true,
+      "first_after_battles": 3,
+      "min_play_sec": 240,
+      "every_n_battles": 1,
+      "max_per_session": 0,
+      "max_per_day": 0,
+      "skip_after_rewarded": true,
+      "chance": 1.0,
+      "intro_sec": 3.0,
+      "bonus_petals": 60
+    },
+    "banner": {
+      "enabled": true,
+      "first_after_battles": 0,
+      "placements": {
+        "results": true
+      }
+    }
+  },
+  "match3": {
+    "enabled": true,
+    "rewarded": {
+      "revive": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
+      },
+      "double_reward": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
+      },
+      "charge": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
+      }
+    },
+    "interstitial": {
+      "enabled": true,
+      "first_after_battles": 3,
+      "min_play_sec": 240,
+      "every_n_battles": 1,
+      "max_per_session": 0,
+      "max_per_day": 0,
+      "skip_after_rewarded": true,
+      "chance": 1.0,
+      "intro_sec": 3.0,
+      "bonus_petals": 60
+    },
+    "banner": {
+      "enabled": true,
+      "first_after_battles": 0,
+      "placements": {
+        "results": true
+      }
+    }
+  }
+}

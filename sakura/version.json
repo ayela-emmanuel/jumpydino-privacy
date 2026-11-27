@@ -1,0 +1,14 @@
+{
+  "shooter": {
+    "android": {
+      "latest": "0.2.0",
+      "url": "https://play.google.com/store/apps/details?id=com.sakuraoverclocked.frontline"
+    }
+  },
+  "match3": {
+    "android": {
+      "latest": "0.2.0",
+      "url": "https://play.google.com/store/apps/details?id=com.sakuraoverclocked.game"
+    }
+  }
+}
