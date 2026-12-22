@@ -1,4 +1,4 @@
 {
- "payload": "{\"seq\":1797780892,\"builds\":{\"20261220-162735\":{\"patch\":null,\"packs\":{}}}}",
- "sig": "m4ihASDxmRKCtJmSqakbWley5vJ+bIIWUPtw5osav3tOd/+JAszr6rVmeAMKDMkvArh7ymaTc7yVZWaHVYcz0nGL6M5qKnQbUMMJCA3wcnxim2oiN0QkbWbq16bHUnNcWjHGDrIAmy7PrzzzOCag5i8/JZr1H98CuvrMFSSPIJApHr20qItTgLMrMHtFiVWor6uL7aaVLGFhY0wbSxQCRm8nbyPWl8eO4GLmTFowHmSmBLqudaQHTUPkfumCXnn2bHMgshhCGC6kKuGCNbqXZSvRsdunpn7tUpEbjTbN+wQDo8pP5YeSjfFU8pLLcBFAq50T8IdQ9w8oKOAqQVl8vA=="
+ "payload": "{\"seq\":1797920451,\"builds\":{\"20261220-162735\":{\"patch\":null,\"packs\":{}},\"20261220-163755\":{\"patch\":{\"version\":\"20261222-071740\",\"url\":\"https://ayela-emmanuel.github.io/jumpydino-privacy/sakura/content/files/shooter/patch-44fe6e8ecb929099.pck\",\"size\":297916,\"sha256\":\"44fe6e8ecb9290990163ca1113b1572c326ebc215df37575673fcd33461226ef\",\"rollout\":100,\"notes\":\"Results card: gold x2 button, remove-ads offer\"},\"packs\":{}}}}",
+ "sig": "G+iziHU5omZjeXujEcWc848zRSSlAjp021zcwXnrgDf9N1F7SMnHh23rdQiiVIjIopYJKCjBELkh6JRzR4Pyy9oVo5U3KZ+hiEORH0WvQPq5XUwulxNRQb7vIIU3LSMiTrkU9+xMFOEYLJddJM+dmDmplVr3vkctCfn5C0yWQnlx45jEPGx0CD8FUna9hiM2FCxBhLWg2uzt/2jTQEDepCu65mpFHOcWK39NYf7G/XWUHnyFlat8B7t4LYYh0l3lDx+qfJrrkiuX6PPyo/hheMcKv79CMMGCFe0Hs88Yauqec4XdAix9wNHq+TCbXY1gyI4vggrURxUpzwseM0gpew=="
 }
