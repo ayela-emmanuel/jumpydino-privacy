@@ -1,7 +1,7 @@
 {
-  "rev": 2,
-  "updated": "2026-11-27 12:39 UTC",
-  "note": "Frontline AdMob unit ids",
+  "rev": 3,
+  "updated": "2026-12-26 14:54 UTC",
+  "note": "Frontline: calmer ads for new players",
   "shooter": {
     "enabled": true,
     "rewarded": {
@@ -23,10 +23,10 @@
     },
     "interstitial": {
       "enabled": true,
-      "first_after_battles": 3,
+      "first_after_battles": 5,
       "min_play_sec": 240,
       "every_n_battles": 1,
-      "max_per_session": 0,
+      "max_per_session": 3,
       "max_per_day": 0,
       "skip_after_rewarded": true,
       "chance": 1.0,
@@ -35,7 +35,7 @@
     },
     "banner": {
       "enabled": true,
-      "first_after_battles": 0,
+      "first_after_battles": 3,
       "placements": {
         "results": true
       }
