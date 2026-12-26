@@ -1,7 +1,7 @@
 {
-  "rev": 3,
-  "updated": "2026-12-26 14:54 UTC",
-  "note": "Frontline: calmer ads for new players",
+  "rev": 4,
+  "updated": "2026-12-26 17:35 UTC",
+  "note": "Frontline: banner off (not earning)",
   "shooter": {
     "enabled": true,
     "rewarded": {
@@ -16,6 +16,21 @@
         "cooldown_sec": 0
       },
       "charge": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
+      },
+      "reroll": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
+      },
+      "patrol": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
+      },
+      "crate": {
         "enabled": true,
         "daily_cap": 0,
         "cooldown_sec": 0
@@ -34,11 +49,19 @@
       "bonus_petals": 60
     },
     "banner": {
-      "enabled": true,
+      "enabled": false,
       "first_after_battles": 3,
       "placements": {
         "results": true
       }
+    },
+    "remove_ads_offer": {
+      "enabled": true,
+      "chance": 0.35,
+      "after_ads": 2,
+      "cooldown_sec": 300,
+      "max_per_day": 3,
+      "results_link": true
     },
     "units": {
       "rewarded": {
@@ -67,6 +90,21 @@
         "enabled": true,
         "daily_cap": 0,
         "cooldown_sec": 0
+      },
+      "reroll": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
+      },
+      "patrol": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
+      },
+      "crate": {
+        "enabled": true,
+        "daily_cap": 0,
+        "cooldown_sec": 0
       }
     },
     "interstitial": {
@@ -87,6 +125,14 @@
       "placements": {
         "results": true
       }
+    },
+    "remove_ads_offer": {
+      "enabled": true,
+      "chance": 0.35,
+      "after_ads": 2,
+      "cooldown_sec": 300,
+      "max_per_day": 3,
+      "results_link": true
     },
     "units": {
       "rewarded": {},
