@@ -1,7 +1,7 @@
 {
-  "rev": 6,
-  "updated": "2026-12-31 18:40 UTC",
-  "note": "Frontline: heroine offers and new Shop on for everyone",
+  "rev": 7,
+  "updated": "2026-12-31 18:50 UTC",
+  "note": "Frontline: new controls, heroine offers and between-battles flow on for everyone",
   "shooter": {
     "enabled": true,
     "rewarded": {
@@ -73,7 +73,8 @@
       "banner": "ca-app-pub-4743984323264721/6658900272"
     },
     "ctl_new_pct": 100,
-    "promo_pct": 100
+    "promo_pct": 100,
+    "flow_new_pct": 100
   },
   "match3": {
     "enabled": true,
