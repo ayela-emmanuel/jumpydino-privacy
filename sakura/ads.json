@@ -1,7 +1,7 @@
 {
-  "rev": 4,
-  "updated": "2026-12-26 17:35 UTC",
-  "note": "Frontline: banner off (not earning)",
+  "rev": 5,
+  "updated": "2026-12-31 18:20 UTC",
+  "note": "Frontline: joystick aim + swipe dodge on for everyone",
   "shooter": {
     "enabled": true,
     "rewarded": {
@@ -71,7 +71,8 @@
       },
       "interstitial": "ca-app-pub-4743984323264721/1733876657",
       "banner": "ca-app-pub-4743984323264721/6658900272"
-    }
+    },
+    "ctl_new_pct": 100
   },
   "match3": {
     "enabled": true,
